@@ -163,7 +163,8 @@ function shadowTexture() {
  * @param {{ mode?: 'hero'|'bowl', reduced?: boolean, stations?: number }} opts
  */
 export function createRingScene(canvas, { mode = "hero", reduced = false, stations = 5 } = {}) {
-  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: "high-performance" });
+  const small = window.innerWidth < 768;
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: !small || (window.devicePixelRatio || 1) < 2, alpha: true, powerPreference: small ? "default" : "high-performance", failIfMajorPerformanceCaveat: false });
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, window.innerWidth < 768 ? 1.25 : 1.75));
 
