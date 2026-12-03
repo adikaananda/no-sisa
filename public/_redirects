@@ -1,0 +1,9 @@
+/paket    /index.html   200
+/masuk    /index.html   200
+/daftar    /index.html   200
+/lupa-sandi    /index.html   200
+/privasi    /index.html   200
+/ketentuan    /index.html   200
+/app    /index.html   200
+/app/*    /index.html   200
+/*    /404.html   404

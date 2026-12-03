@@ -1,0 +1,22 @@
+# No Sisa
+
+> Platform operasional dapur untuk restoran, kafe, katering, cloud kitchen, dan hotel di Indonesia. Kasir dengan potong stok otomatis dari resep, prediksi porsi, saran belanja, menu dari bahan berisiko kedaluwarsa, analisis kerugian per menu dalam rupiah, dan penyaluran sisa organik ke mitra pengolah.
+
+## Modul
+
+- Kasir: struk, diskon, pajak, service, metode bayar (tunai, QRIS, transfer, kartu), pembatalan, rekap kas. Setiap transaksi memotong stok sesuai resep.
+- Stok bahan: pembelian, stock opname, mutasi, ketahanan stok dalam hari, daftar belanja.
+- Menu & resep: food cost dan margin per menu; rekomendasi menu dari bahan berisiko (AI).
+- Prediksi: porsi per menu 7 hari ke depan dan rencana produksi harian.
+- Analisis kerugian: porsi disiapkan dibanding terjual, dihitung dari biaya bahan.
+- Laporan: omzet, food cost, kinerja menu, metode bayar, sisa tersalurkan.
+- Circular Recovery: catat sisa, rekomendasi jalur (donasi, pakan, maggot BSF, biogas, kompos), cocokkan mitra, jadwal angkut, verifikasi berat, pembayaran per kg.
+
+## Paket
+
+Benih, Tunas, Rimbun. Harga diumumkan saat peluncuran. Program pilot 30 hari tersedia: https://no-sisa.vercel.app/paket
+
+## Tautan
+
+- Beranda: https://no-sisa.vercel.app/
+- Daftar: https://no-sisa.vercel.app/daftar

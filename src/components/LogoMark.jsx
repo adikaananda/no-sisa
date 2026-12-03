@@ -1,40 +1,31 @@
-// Rekonstruksi vektor dari logo No Sisa (mangkuk sayur di dalam lingkaran).
-// Ganti dengan <img src="/logo.svg" /> milikmu sendiri kalau sudah ada file logo final.
-export default function LogoMark({ size = 40, className = "" }) {
+export default function LogoMark({ size = 36, className = "", light = false }) {
   return (
-    <img
-      src="nosisa.png"
-      width={34}
-      height={34}
-      className={`${className} rounded-full object-cover`}
-      alt="Logo No Sisa"
-    />
+    <span
+      className={`inline-grid place-items-center rounded-full shrink-0 ${className}`}
+      style={{ width: size, height: size, background: light ? "transparent" : "#fff" }}
+    >
+      <img src="/logo-96.webp" width={size - 4} height={size - 4} alt="" decoding="async" style={{ width: size - 4, height: size - 4 }} />
+    </span>
   );
 }
 
-export function LogoLockup({ size = 36, tagline = true, dark = false }) {
+export function LogoLockup({ size = 34, dark = false, tagline = false }) {
   return (
-    <div className="flex items-center gap-2.5">
+    <span className="inline-flex items-center gap-2.5">
       <LogoMark size={size} />
-      <div className="leading-tight">
-        <div
-          className="font-bold tracking-tight"
-          style={{
-            fontSize: size * 0.62,
-            color: dark ? "#fff" : "var(--color-forest-900)",
-          }}
+      <span className="leading-none">
+        <span
+          className="block font-display font-bold tracking-[-0.03em]"
+          style={{ fontSize: size * 0.6, color: dark ? "#fff" : "var(--brand)" }}
         >
           No Sisa
-        </div>
+        </span>
         {tagline && (
-          <div
-            className="text-[11px] font-medium -mt-0.5"
-            style={{ color: dark ? "var(--color-leaf-100)" : "var(--color-leaf-500)" }}
-          >
+          <span className="block mt-1 text-[11px] font-medium" style={{ color: dark ? "var(--color-leaf-100)" : "var(--muted)" }}>
             Predict better. Waste less.
-          </div>
+          </span>
         )}
-      </div>
-    </div>
+      </span>
+    </span>
   );
 }

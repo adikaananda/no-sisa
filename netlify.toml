@@ -1,0 +1,11 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Catatan: fungsi /api/ai ditulis untuk Vercel. Di Netlify, aplikasi tetap berjalan
+# dengan Mesin No Sisa dan kunci Gemini per pengguna (Pengaturan > AI).
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
