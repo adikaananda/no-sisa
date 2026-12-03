@@ -1,0 +1,36 @@
+# No Sisa
+
+> Platform AI food intelligence berbasis web untuk restoran, katering, dan cloud kitchen. No Sisa mengurangi food waste dari hulu ke hilir: mencegah sisa sejak pembelian stok, lalu menyalurkan sisa yang tetap terjadi ke mitra pengolah dan membayar restoran per kg.
+
+## Modul
+
+- Stock Predictor: prediksi kebutuhan bahan dan penanda stok yang akan kedaluwarsa. https://no-sisa.vercel.app/#/app/stock-predictor
+- AI Menu Planner: menu dari bahan hampir kedaluwarsa dengan estimasi gizi. https://no-sisa.vercel.app/#/app/menu-planner
+- Analisis Kerugian: data penjualan (POS) dibandingkan prediksi, kerugian dihitung dalam Rupiah. https://no-sisa.vercel.app/#/app/loss-analysis
+- Circular Recovery: catat sisa, cocokkan mitra, jadwalkan penjemputan, timbang ulang, bayar per kg. https://no-sisa.vercel.app/#/app/cr-overview
+
+## Jalur penyaluran (urutan hierarki)
+
+1. Donasi pangan (makanan berlebih yang masih layak)
+2. Pengolah pakan ternak
+3. Maggot BSF
+4. Biogas
+5. Pengomposan
+
+Pembayaran memakai berat yang diterima mitra. Selisih berat di atas 10% ditandai untuk ditinjau. Harga per kg di prototipe berasal dari mitra contoh (sekitar Rp100 sampai Rp500 per kg).
+
+## Konteks
+
+- Sejak 1 April 2026 TPA Suwung (Bali) tidak lagi menerima sampah organik.
+- Indonesia membuang 23 sampai 48 juta ton pangan per tahun pada 2000 sampai 2019, dengan kerugian Rp213 sampai 551 triliun per tahun (Bappenas 2021).
+- Pasar awal: restoran dan rumah makan di Badung dan Denpasar.
+
+## Rencana harga
+
+- Starter: gratis
+- Growth: Rp299.000 sampai Rp499.000 per outlet per bulan
+- Enterprise: mulai Rp1.500.000 per outlet per bulan
+
+## Catatan prototipe
+
+Prototipe memakai data dapur contoh yang tersimpan di browser (localStorage). Fitur AI memakai kunci API milik pengguna. Kode sumber: https://github.com/adikaananda/no-sisa

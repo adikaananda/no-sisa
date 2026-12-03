@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Sidebar from "./components/Sidebar";
 import Topbar from "./components/Topbar";
 import Dashboard from "./pages/Dashboard";
@@ -85,16 +85,33 @@ const PAGES = {
   },
 };
 
+function pageFromHash() {
+  const id = window.location.hash.replace(/^#\/app\/?/, "");
+  return PAGES[id] ? id : "dashboard";
+}
+
 export default function App() {
-  const [active, setActive] = useState("dashboard");
+  const [active, setActive] = useState(pageFromHash);
   const [params, setParams] = useState({});
   const [sidebarOpen, setSidebarOpen] = useState(false);
 
   const { title, subtitle, Component } = PAGES[active];
 
   // params opsional untuk meneruskan konteks antar halaman (mis. recordId di Circular Recovery)
+  // Halaman aktif tercermin di URL (#/app/<halaman>) agar bisa dibagikan dan dibuka langsung.
+  useEffect(() => {
+    const on = () => setActive(pageFromHash());
+    window.addEventListener("hashchange", on);
+    return () => window.removeEventListener("hashchange", on);
+  }, []);
+
+  useEffect(() => {
+    document.title = `${PAGES[active].title} · No Sisa`;
+  }, [active]);
+
   function navigate(page, nextParams = {}) {
     setActive(page);
+    if (pageFromHash() !== page) history.pushState(null, "", `#/app/${page}`);
     setParams(nextParams);
     setSidebarOpen(false);
     window.scrollTo({ top: 0, behavior: "smooth" });

@@ -1,5 +1,4 @@
-import { Menu, Bell } from "lucide-react";
-import images from "../lib/images";
+import { Menu } from "lucide-react";
 
 export default function Topbar({ title, subtitle, onMenuClick }) {
   return (
@@ -18,19 +17,9 @@ export default function Topbar({ title, subtitle, onMenuClick }) {
           {subtitle && <p className="text-sm text-[var(--color-ink-600)] truncate">{subtitle}</p>}
         </div>
 
-        <button
-          className="relative w-10 h-10 shrink-0 grid place-items-center rounded-xl bg-white border border-leaf-100 text-[var(--color-forest-900)] hover:bg-leaf-50"
-          aria-label="Notifikasi"
-        >
-          <Bell size={18} />
-          <span className="absolute top-2 right-2.5 w-1.5 h-1.5 rounded-full bg-[var(--color-amber-500)]" />
-        </button>
-
-        <img
-          src={images.team.avatar1}
-          alt="Foto profil pengguna"
-          className="w-10 h-10 rounded-full object-cover border-2 border-white shadow-sm shrink-0"
-        />
+        <span className="hidden sm:inline-flex shrink-0 items-center text-xs font-medium text-[var(--color-ink-600)] border border-leaf-100 bg-white rounded-full px-3 py-1.5">
+          Prototipe · data contoh
+        </span>
       </div>
     </header>
   );

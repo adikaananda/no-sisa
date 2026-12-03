@@ -1,7 +1,7 @@
 export function Card({ children, className = "", as: As = "div", ...props }) {
   return (
     <As
-      className={`bg-white rounded-[var(--radius-card)] border border-leaf-100/70 shadow-[var(--shadow-card)] transition-shadow hover:shadow-[var(--shadow-card-hover)] ${className}`}
+      className={`bg-white rounded-[var(--radius-card)] border border-leaf-100/70 shadow-[var(--shadow-card)] ${className}`}
       {...props}
     >
       {children}

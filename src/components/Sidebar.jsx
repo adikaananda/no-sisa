@@ -1,4 +1,4 @@
-import { LayoutDashboard, ChefHat, PackageSearch, PieChart, Wallet, Settings, Leaf, X, Recycle } from "lucide-react";
+import { LayoutDashboard, ChefHat, PackageSearch, PieChart, Wallet, Settings, ArrowLeft, X, Recycle } from "lucide-react";
 import { LogoLockup } from "./LogoMark";
 
 const NAV = [
@@ -37,7 +37,7 @@ export default function Sidebar({ active, onNavigate, open, onClose }) {
       )}
       <aside
         className={`fixed lg:sticky top-0 left-0 h-screen w-72 shrink-0 bg-[var(--color-forest-900)] text-white z-40
-        flex flex-col transition-transform duration-300 ease-out
+        flex flex-col transition-transform duration-300 ease-[var(--ease-drawer)]
         ${open ? "translate-x-0" : "-translate-x-full"} lg:translate-x-0`}
       >
         <div className="flex items-center justify-between px-6 pt-6 pb-5">
@@ -101,15 +101,13 @@ export default function Sidebar({ active, onNavigate, open, onClose }) {
           })}
         </nav>
 
-        <div className="m-4 p-4 rounded-2xl bg-white/10">
-          <div className="flex items-center gap-2 text-[var(--color-gold-400)] mb-1.5">
-            <Leaf size={16} />
-            <span className="text-xs font-semibold">Dampak bulan ini</span>
-          </div>
-          <p className="text-sm text-white/85 leading-snug">
-            24.6 kg food waste berhasil dicegah setara 62.3 kg CO₂e.
-          </p>
-        </div>
+        <a
+          href="#/"
+          className="m-4 px-4 py-3 rounded-xl text-sm text-white/80 hover:text-white hover:bg-white/10 inline-flex items-center gap-2 transition-colors"
+        >
+          <ArrowLeft size={16} />
+          Kembali ke beranda
+        </a>
       </aside>
     </>
   );

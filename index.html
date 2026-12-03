@@ -2,18 +2,82 @@
 <html lang="id">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/logo.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="No Sisa AI Food Intelligence Platform. Predict better. Waste less." />
+    <title>No Sisa: cegah dan salurkan sisa makanan dapur restoran</title>
+    <meta
+      name="description"
+      content="No Sisa membantu restoran dan katering memprediksi stok, mengolah bahan hampir kedaluwarsa, menghitung kerugian, dan menjual sisa organik per kg ke mitra."
+    />
+    <link rel="canonical" href="https://no-sisa.vercel.app/" />
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <meta name="theme-color" content="#1e5e3a" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:site_name" content="No Sisa" />
+    <meta property="og:title" content="No Sisa: cegah dan salurkan sisa makanan dapur restoran" />
+    <meta
+      property="og:description"
+      content="Prediksi stok, menu dari bahan hampir kedaluwarsa, kerugian dalam Rupiah, dan penyaluran sisa organik per kg ke mitra pengolah."
+    />
+    <meta property="og:url" content="https://no-sisa.vercel.app/" />
+    <meta property="og:image" content="https://no-sisa.vercel.app/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,500&family=JetBrains+Mono:wght@400;500&display=swap"
-      rel="stylesheet"
-    />
-    <title>No Sisa Predict better. Waste less.</title>
+    <link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "SoftwareApplication",
+            "name": "No Sisa",
+            "url": "https://no-sisa.vercel.app/",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Web",
+            "inLanguage": "id",
+            "description": "Platform AI food intelligence untuk restoran, katering, dan cloud kitchen: prediksi stok, menu dari bahan hampir kedaluwarsa, analisis kerugian food waste dalam Rupiah, dan penyaluran sisa organik per kg ke bank pangan, pengolah pakan, maggot BSF, biogas, atau kompos.",
+            "offers": [
+              { "@type": "Offer", "name": "Starter", "price": "0", "priceCurrency": "IDR" },
+              { "@type": "Offer", "name": "Growth", "price": "299000", "priceCurrency": "IDR" },
+              { "@type": "Offer", "name": "Enterprise", "price": "1500000", "priceCurrency": "IDR" }
+            ],
+            "codeRepository": "https://github.com/adikaananda/no-sisa"
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Apa itu No Sisa?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Aplikasi web untuk dapur restoran, katering, dan cloud kitchen yang mencegah sisa makanan sejak pembelian stok, lalu menyalurkan sisa yang tetap terjadi ke mitra pengolah." }
+              },
+              {
+                "@type": "Question",
+                "name": "Bagaimana restoran mendapat uang dari sisa makanan?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Mitra pengolah membeli sisa organik per kg berdasarkan berat yang ditimbang ulang saat diterima. Selisih di atas 10% ditandai untuk ditinjau." }
+              },
+              {
+                "@type": "Question",
+                "name": "Kenapa ini penting di Bali sekarang?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Sejak 1 April 2026 TPA Suwung tidak lagi menerima sampah organik, sehingga restoran perlu jalur penyaluran lain dan bukti penyalurannya." }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
+    <noscript>
+      No Sisa membantu restoran dan katering mencegah sisa makanan dan menyalurkan sisa organik per kg ke mitra
+      pengolah. Aktifkan JavaScript untuk membuka prototipe. Ringkasan teks: /llms.txt
+    </noscript>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
